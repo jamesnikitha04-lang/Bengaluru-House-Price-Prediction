@@ -1,7 +1,5 @@
-joblib
-numpy
 flask
-sklearn
-scikit-learn 
-scipy 
-matplotlib
+gunicorn
+scikit-learn
+pandas
+numpy
